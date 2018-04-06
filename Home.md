@@ -1,1 +1,1 @@
-See here for packager docs: https://rubenarslan.github.io/codebook/
+See here for package docs: https://rubenarslan.github.io/codebook/
