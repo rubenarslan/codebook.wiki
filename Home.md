@@ -1,7 +1,1 @@
-Welcome to the codebook wiki!
-
-````
-```{r}
-print(bla$x)
-```
-````
+See here for packager docs: https://rubenarslan.github.io/codebook/
